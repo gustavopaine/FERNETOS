@@ -1,3 +1,32 @@
+# 🍸 FernetOS 3
+
+Sistema profesional para **formular, producir y validar amari de competición**: fernet, americano (infusión y base vínica), bitter rojo, vermut rosso, vermut blanco y amaro configurable.
+
+## Inicio rápido
+
+```bash
+pip install -r requirements.txt
+python inicializar_bd_fernet.py      # tinturas de ejemplo (opcional)
+python inicializar_demo_pro.py       # recetas, lotes, catas y un concurso demo (opcional)
+streamlit run app.py
+```
+
+## Qué hay de nuevo en la versión 3
+
+| Sección | Para qué sirve |
+|---|---|
+| 🏠 **Inicio** | Estado general: lotes en reposo, QC pendiente, próximos concursos. |
+| 🧬 **Formulador Pro** | Solver con contracción real alcohol-agua, perfil sensorial predicho, optimizador de dosis, versiones con comparación, costos y calculadoras de laboratorio. Calibra el modelo con tus catas. |
+| 🏭 **Producción y calidad** | Lotes trazables, plan vs. real, mediciones (ABV, densidad, pH, turbidez, frío), QC con semáforo, corrección de lote, consistencia entre lotes, ficha PDF. |
+| 👅 **Laboratorio sensorial** | Catas a ciegas descriptivas, triangulares, dúo-trío, de preferencia y simulacro de jurado; estadística (binomial, ANOVA, Tukey) y desempeño del panel. |
+| 🏁 **Preparación para competencia** | Postulaciones, checklist automático, puntaje y probabilidad de medalla estimados, micro-ajuste guiado por la cata y dossier PDF. |
+
+Los rangos de cada familia, los perfiles objetivo, los aportes sensoriales por grupo de tintura y las rúbricas están en **`config/familias_pro.yaml`**. Son orientativos y editables: ajustalos al reglamento de cada concurso.
+
+Detalle completo de cambios en [CHANGELOG.md](CHANGELOG.md). El manual de abajo describe los **módulos clásicos**, que siguen disponibles en la sección "Módulos clásicos" del menú.
+
+---
+
 📚 MANUAL COMPLETO DE FERNETOS
 Sistema de Formulación para Amari Competitivos
 Bienvenido a FernetOS, un sistema profesional diseñado para ayudarte a crear, controlar y optimizar la producción de fernet y otros amari de manera precisa y repetible. Este manual te guiará paso a paso desde la instalación hasta la producción de tu primer lote competitivo.

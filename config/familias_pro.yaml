@@ -1,0 +1,281 @@
+# =====================================================================
+# FernetOS 3 · Catálogo de familias (capa Pro)
+# ---------------------------------------------------------------------
+# Rangos ORIENTATIVOS y EDITABLES. Cada concurso y cada marco legal
+# (CAA en Argentina, reglamentos UE para vermut, etc.) puede fijar
+# límites propios: ajustalos acá y toda la app (solver, optimizador,
+# control de calidad y checklist de competencia) los toma en vivo.
+#
+# Escala sensorial: 0 (ausente) a 10 (máxima intensidad).
+# =====================================================================
+
+atributos:
+  amargor:       {nombre: "Amargor",              grupo: "boca"}
+  dulzor:        {nombre: "Dulzor",               grupo: "boca"}
+  herbal:        {nombre: "Herbal / verde",       grupo: "aroma"}
+  mentolado:     {nombre: "Mentolado",            grupo: "aroma"}
+  citrico:       {nombre: "Cítrico",              grupo: "aroma"}
+  especiado:     {nombre: "Especiado",            grupo: "aroma"}
+  floral:        {nombre: "Floral",               grupo: "aroma"}
+  amaderado:     {nombre: "Amaderado / resinoso", grupo: "aroma"}
+  terroso:       {nombre: "Terroso / raíces",     grupo: "aroma"}
+  vinoso:        {nombre: "Vinoso",               grupo: "aroma"}
+  astringencia:  {nombre: "Astringencia",         grupo: "boca"}
+  cuerpo:        {nombre: "Cuerpo / textura",     grupo: "boca"}
+  calidez:       {nombre: "Calidez alcohólica",   grupo: "boca"}
+  persistencia:  {nombre: "Persistencia",         grupo: "boca"}
+
+familias:
+  fernet:
+    nombre: "Fernet"
+    base: destilado              # destilado | vinica
+    abv: {min: 38.0, max: 45.0, default: 40.0}
+    azucar_g_l: {min: 60, max: 220, default: 150}
+    vino_pct: null
+    ph: {min: 4.0, max: 5.8}
+    turbidez_max_ntu: 5.0
+    color_objetivo: "Marrón muy oscuro, casi negro, brillante"
+    maduracion_min_dias: 60
+    modos_servicio: ["puro", "con cola 1:3", "con cola 1:4"]
+    tolerancias: {abv: 0.3, azucar_g_l: 10}
+    perfil_objetivo:
+      amargor: 8.0
+      dulzor: 3.5
+      herbal: 6.5
+      mentolado: 6.0
+      citrico: 2.5
+      especiado: 5.0
+      floral: 2.0
+      amaderado: 3.0
+      terroso: 4.0
+      vinoso: 0.0
+      astringencia: 3.5
+      cuerpo: 6.0
+      calidez: 5.5
+      persistencia: 8.0
+    pesos_atributos: {amargor: 2.0, mentolado: 1.5, herbal: 1.5, persistencia: 1.5}
+
+  americano:
+    nombre: "Americano (infusión directa)"
+    base: destilado
+    abv: {min: 12.0, max: 20.0, default: 15.0}
+    azucar_g_l: {min: 120, max: 260, default: 180}
+    vino_pct: null
+    ph: {min: 3.0, max: 4.5}
+    turbidez_max_ntu: 5.0
+    color_objetivo: "Ámbar dorado a cobrizo"
+    maduracion_min_dias: 21
+    modos_servicio: ["puro con hielo", "con soda 1:1", "con soda 1:2"]
+    tolerancias: {abv: 0.3, azucar_g_l: 10}
+    perfil_objetivo:
+      amargor: 4.5
+      dulzor: 6.5
+      herbal: 4.5
+      mentolado: 0.5
+      citrico: 6.0
+      especiado: 3.0
+      floral: 3.5
+      amaderado: 1.0
+      terroso: 1.5
+      vinoso: 0.0
+      astringencia: 2.0
+      cuerpo: 5.0
+      calidez: 2.5
+      persistencia: 5.5
+    pesos_atributos: {citrico: 1.5, dulzor: 1.5, amargor: 1.5}
+
+  americano_vinico:
+    nombre: "Americano / Gancia (base vínica)"
+    base: vinica
+    abv: {min: 14.5, max: 18.0, default: 16.5}
+    azucar_g_l: {min: 100, max: 200, default: 140}
+    vino_pct: {min: 75.0, max: 85.0, default: 78.0}
+    ph: {min: 3.0, max: 4.0}
+    turbidez_max_ntu: 5.0
+    color_objetivo: "Ámbar dorado"
+    maduracion_min_dias: 21
+    modos_servicio: ["puro con hielo", "con soda 1:1", "con soda 1:2"]
+    tolerancias: {abv: 0.3, azucar_g_l: 10}
+    perfil_objetivo:
+      amargor: 4.0
+      dulzor: 6.0
+      herbal: 4.5
+      mentolado: 0.5
+      citrico: 5.0
+      especiado: 3.0
+      floral: 4.0
+      amaderado: 1.5
+      terroso: 1.5
+      vinoso: 5.0
+      astringencia: 2.5
+      cuerpo: 5.0
+      calidez: 3.0
+      persistencia: 5.5
+    pesos_atributos: {vinoso: 1.5, dulzor: 1.5, citrico: 1.2}
+
+  bitter_rojo:
+    nombre: "Bitter rojo (estilo Campari)"
+    base: destilado
+    abv: {min: 20.0, max: 30.0, default: 25.0}
+    azucar_g_l: {min: 150, max: 300, default: 220}
+    vino_pct: null
+    ph: {min: 3.0, max: 4.5}
+    turbidez_max_ntu: 4.0
+    color_objetivo: "Rojo rubí intenso y limpio"
+    maduracion_min_dias: 30
+    modos_servicio: ["puro con hielo", "con soda 1:2", "con tónica 1:2", "en Negroni"]
+    tolerancias: {abv: 0.3, azucar_g_l: 10}
+    perfil_objetivo:
+      amargor: 7.0
+      dulzor: 6.0
+      herbal: 3.0
+      mentolado: 0.0
+      citrico: 7.0
+      especiado: 3.5
+      floral: 2.5
+      amaderado: 2.0
+      terroso: 2.5
+      vinoso: 0.0
+      astringencia: 3.0
+      cuerpo: 5.5
+      calidez: 4.0
+      persistencia: 7.0
+    pesos_atributos: {amargor: 2.0, citrico: 2.0, dulzor: 1.5}
+
+  vermut_rosso:
+    nombre: "Vermut rosso"
+    base: vinica
+    abv: {min: 14.5, max: 22.0, default: 16.0}
+    azucar_g_l: {min: 100, max: 200, default: 150}
+    vino_pct: {min: 75.0, max: 85.0, default: 75.0}
+    ph: {min: 3.0, max: 4.0}
+    turbidez_max_ntu: 5.0
+    color_objetivo: "Caoba / caramelo rojizo"
+    maduracion_min_dias: 30
+    modos_servicio: ["puro con hielo y naranja", "con soda 1:1", "en Negroni / Manhattan"]
+    tolerancias: {abv: 0.3, azucar_g_l: 10}
+    perfil_objetivo:
+      amargor: 4.5
+      dulzor: 6.0
+      herbal: 5.0
+      mentolado: 0.5
+      citrico: 4.0
+      especiado: 5.5
+      floral: 3.0
+      amaderado: 3.0
+      terroso: 2.0
+      vinoso: 6.0
+      astringencia: 3.0
+      cuerpo: 6.0
+      calidez: 3.5
+      persistencia: 6.5
+    pesos_atributos: {vinoso: 1.5, especiado: 1.5, amargor: 1.2}
+
+  vermut_blanco:
+    nombre: "Vermut blanco / bianco"
+    base: vinica
+    abv: {min: 14.5, max: 22.0, default: 16.0}
+    azucar_g_l: {min: 100, max: 180, default: 140}
+    vino_pct: {min: 75.0, max: 85.0, default: 78.0}
+    ph: {min: 3.0, max: 4.0}
+    turbidez_max_ntu: 3.0
+    color_objetivo: "Paja pálido, cristalino"
+    maduracion_min_dias: 21
+    modos_servicio: ["puro con hielo", "con tónica 1:2"]
+    tolerancias: {abv: 0.3, azucar_g_l: 10}
+    perfil_objetivo:
+      amargor: 3.0
+      dulzor: 6.0
+      herbal: 5.0
+      mentolado: 0.5
+      citrico: 4.5
+      especiado: 2.5
+      floral: 5.5
+      amaderado: 1.0
+      terroso: 1.0
+      vinoso: 5.5
+      astringencia: 2.0
+      cuerpo: 5.0
+      calidez: 3.0
+      persistencia: 5.0
+    pesos_atributos: {floral: 1.5, vinoso: 1.5, dulzor: 1.2}
+
+  amaro:
+    nombre: "Amaro genérico (configurable)"
+    base: destilado
+    abv: {min: 16.0, max: 40.0, default: 30.0}
+    azucar_g_l: {min: 80, max: 300, default: 180}
+    vino_pct: null
+    ph: {min: 3.0, max: 5.8}
+    turbidez_max_ntu: 5.0
+    color_objetivo: "Según estilo"
+    maduracion_min_dias: 45
+    modos_servicio: ["puro", "con hielo", "con soda 1:2"]
+    tolerancias: {abv: 0.3, azucar_g_l: 10}
+    perfil_objetivo:
+      amargor: 6.0
+      dulzor: 5.5
+      herbal: 5.5
+      mentolado: 2.0
+      citrico: 4.0
+      especiado: 4.5
+      floral: 3.0
+      amaderado: 3.0
+      terroso: 3.0
+      vinoso: 0.0
+      astringencia: 3.0
+      cuerpo: 6.0
+      calidez: 4.5
+      persistencia: 6.5
+    pesos_atributos: {amargor: 1.5}
+
+# Aporte sensorial por defecto de cada grupo funcional de tintura,
+# a la dosis de referencia (ml de tintura por litro de producto).
+# Son PRIORES: el módulo "Calibrar modelo" los ajusta con tus catas.
+impacto_por_grupo:
+  dosis_ref_ml_l: 10.0
+  amargos_estructurales: {amargor: 5.0, terroso: 1.5, persistencia: 2.5, astringencia: 1.0}
+  aromatica_alta:        {herbal: 3.5, mentolado: 3.5, floral: 1.0, persistencia: 1.0}
+  especias_calidas:      {especiado: 4.5, amaderado: 1.0, persistencia: 1.0}
+  citricos:              {citrico: 4.5, amargor: 0.8}
+  correctivos:           {dulzor: 0.8, especiado: 1.0, cuerpo: 1.0}
+  quinados:              {amargor: 4.5, astringencia: 2.0, persistencia: 1.5}
+  botanicos_aromaticos:  {herbal: 3.5, floral: 1.0}
+  citricos_amargos:      {citrico: 3.5, amargor: 2.0}
+  especiado_suave:       {especiado: 3.0}
+  raices_aromaticas:     {terroso: 3.0, herbal: 1.5, amargor: 1.0}
+  amaderados:            {amaderado: 3.5, astringencia: 2.0}
+  colorantes_naturales:  {floral: 0.8, astringencia: 0.8}
+  experimental:          {}
+
+# Plantillas de rúbrica para estimar cómo te va a puntuar un jurado.
+# No son reglamentos oficiales: copiá la del concurso al que vas.
+rubricas:
+  fernetos_15_30_55:
+    nombre: "Torneo FernetOS (visual 15 · aroma 30 · sabor 55)"
+    escala_max: 10
+    criterios:
+      visual: {nombre: "Aspecto visual", peso: 0.15}
+      aroma:  {nombre: "Aroma", peso: 0.30}
+      sabor:  {nombre: "Sabor y boca", peso: 0.55}
+  cien_puntos:
+    nombre: "100 puntos (apariencia · nariz · boca · final · impresión)"
+    escala_max: 100
+    criterios:
+      apariencia: {nombre: "Apariencia", peso: 0.10}
+      nariz:      {nombre: "Nariz", peso: 0.30}
+      boca:       {nombre: "Boca", peso: 0.35}
+      final:      {nombre: "Final", peso: 0.15}
+      impresion:  {nombre: "Impresión general", peso: 0.10}
+  combinado:
+    nombre: "Trago combinado (puro 40% · con mixer 60%)"
+    escala_max: 10
+    criterios:
+      puro:       {nombre: "Evaluación en puro", peso: 0.40}
+      con_mixer:  {nombre: "Evaluación con mixer", peso: 0.60}
+
+# Umbrales de medalla para la estimación (porcentaje del puntaje máximo).
+medallas:
+  oro: 0.90
+  plata: 0.80
+  bronce: 0.70
